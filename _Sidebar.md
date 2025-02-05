@@ -1,0 +1,1 @@
+1. [Начало](https://www.kontrax.bg/bg/predizvikatelstva-koito-stoyat-pred-obrazovanieto-s-navlizane-na-novite-tehnologii-v-izkustveniya-intelekt-ii)
